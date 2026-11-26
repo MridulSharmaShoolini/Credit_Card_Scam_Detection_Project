@@ -1,0 +1,11 @@
+# Dataset is ~150 MB (GitHub limit is 100 MB) - download it from Kaggle instead
+creditcard.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated model file (recreated by running fraud_detection.py)
+outputs/best_model.joblib
